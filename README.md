@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently good at python web application , framework : django , flask , flutter , kivy and also hosting and am daily doing research to learn more 
+I am currently good at python web application , framework : django , flask , flutter , kivy and also hosting and am daily doing research to learn more  , database am using is POSTGRE & MONGLE DB 
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/De Koros jun) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@korosdeveloper_africa_ke) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:korosamos39@gmail.com) 
